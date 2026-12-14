@@ -20,6 +20,9 @@ build-backend = "uv_build"
 [tool.uv.build-backend]
 module-root = ""
 
+[tool.uv.sources]
+django-stubs = { git = "https://github.com/typeddjango/django-stubs.git", branch = "master" }
+
 [dependency-groups]
 dev = [
     "mypy>=2.4.1",
