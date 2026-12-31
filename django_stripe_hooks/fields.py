@@ -34,7 +34,7 @@ class MoneyDescriptor:
       obj.__dict__[self.field.attname] = value
 
 
-class MoneyField(models.DecimalField):  # type: ignore[type-arg]
+class MoneyField(models.DecimalField):
   """A DecimalField whose Python representation is a Money instance.
 
   Parameters
